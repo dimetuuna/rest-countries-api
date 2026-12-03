@@ -163,6 +163,16 @@ The live site runs on Vercel at **https://rest-countries-api-fawn-delta.vercel.a
 
 Contributions, issues and feature requests are welcome. Feel free to open an issue or submit a PR.
 
+
+## Related projects
+
+More front-end work by [Pablo Bermejo](https://github.com/dimetuuna):
+
+- [Portfolio](https://github.com/dimetuuna/portfolio) — the bilingual Next.js site that presents this and every other project.
+- [Multi-step Form](https://github.com/dimetuuna/multi-step-form) — a four-step subscription flow built with Vite and TypeScript.
+- [Weather App](https://github.com/dimetuuna/weather-app) — live forecasts with unit switching and geolocation.
+
+
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
